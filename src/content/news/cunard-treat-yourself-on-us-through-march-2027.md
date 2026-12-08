@@ -1,0 +1,82 @@
+---
+title: "Cunard reopens Treat Yourself through 1 March"
+description: "Cunard's 7 Dec release and its offer page open Treat Yourself for new bookings through 1 Mar 2027, with up to 30% off select sailings."
+answer: "Cunard's 7 Dec 2026 release opens Treat Yourself for new bookings through 1 Mar 2027. The offer page read on 8 Dec agrees on up to 30 percent off the voyage fare, credit from a balcony, and a deposit of 12.5 percent or 10 percent. Select voyages run from May 2027 through Jan 2029. Neither page prints a dollar fare."
+tldr: "Cunard's 7 Dec 2026 release and the offer page read on 8 Dec open Treat Yourself for new bookings through 1 Mar 2027, with up to 30 percent off the voyage fare on select sailings and a reduced deposit of 12.5 percent or 10 percent. The release prints a $1,000 Queens Grill credit the offer-page terms that were read do not, so that figure is not the booking rule here."
+presenter: Matthew
+publishDate: 2026-12-08T07:06:00-05:00
+line: "Cunard"
+ships: ["Queen Elizabeth", "Queen Anne", "Queen Mary 2", "Queen Victoria"]
+topics: [Money]
+faq:
+  - q: "Who can book Treat Yourself, and when does it end?"
+    a: "The offer page read on 8 Dec 2026 says new bookings from 8 Dec 2026 through 1 Mar 2027, for guests 21 or older who live in the 50 U.S. states, the District of Columbia, Canada, Bermuda, Puerto Rico, or Mexico. The release names the same booking window and does not print that residency list. The code on both is NL1/N2A. Select voyages only."
+  - q: "What deposit do you pay?"
+    a: "The release and the offer page both head this as a 50 percent reduced refundable deposit, then print the amount you pay: 12.5 percent of the total voyage price on voyages of 30 nights or fewer, and 10 percent on voyages of 31 nights or longer. The offer page adds that the deposit is due within three days, and that the reduced deposit does not apply inside final payment. Neither page prints the deposit rate those percentages are cut from."
+  - q: "Does a Queens Grill suite get $1,000 in onboard credit?"
+    a: "The 7 Dec release says $700 per Queens Grill suite on eligible voyages of eight to 21 nights, and $1,000 per suite on eligible voyages of 54 nights or longer. Cruise Industry News on 8 Dec repeats both figures. The offer-page terms that were read describe onboard credit as up to $700 per stateroom, $350 per person, based on a Queens Grill suite of eight to 21 nights. That terms text does not print $1,000. This post does not treat $1,000 as the booking rule."
+sources:
+  - claim: >-
+      PR Newswire, Cunard, Santa Clarita, Calif., 7 Dec 2026, 11:28 ET. Treat Yourself, On Us returns for new bookings from 8 Dec 2026 through 1 Mar 2027, on select voyages departing between May 2027 and Jan 2029. The lede offers up to 30 percent off Launch Voyage Fares, up to $700 in onboard credit per stateroom, and a 50 percent reduced refundable deposit. For the first time, solo travelers get the full onboard credit for their eligible stateroom, plus the full $200 spa credit when they book a Princess Grill or Queens Grill suite. Onboard credit is for a balcony or higher and varies by voyage length and category. A Queens Grill suite can receive $700 per suite on eligible voyages of eight to 21 nights and $1,000 per suite on eligible voyages of 54 nights or longer. Eligible Princess Grill and Queens Grill bookings also include the Hotel Charge and $200 in spa credit per suite. The offer covers all four queens, with itineraries in Europe, the Mediterranean, Canada, and the Caribbean, plus transatlantic crossings and World Voyage segments. Four examples are named: Queen Elizabeth, seven nights, sets sail 14 May 2027 after Barcelona, and the text then names Istanbul; Queen Anne, seven-night roundtrip, Southampton, 20 June 2027, Norwegian fjords, with no port list; Queen Mary 2, seven nights, New York to Southampton, 14 June 2027, after an extensive refurbishment; Queen Victoria, 14-night roundtrip, Southampton, 27 June 2027, Scotland, England, Wales, and Ireland, naming Edinburgh, a Loch Ness tour from Invergordon, and an evening departure from Liverpool. Guests can add a Signature Package or a Premium Signature Package. White Star Luggage Service booked by 1 Mar 2027 saves 10 percent on Luggage Forward shipping with code CUNWAVE, before taxes and fees. The offer-details block says the 30 percent applies to the voyage-fare portion of Launch Voyage Fares. The reduced refundable deposit is 12.5 percent of the total voyage price for voyages of 30 nights or fewer and 10 percent for voyages of 31 nights or longer. Onboard credit of up to $700 per stateroom is for balcony and above. Single-occupancy staterooms, or guests paying the single-occupancy supplement, receive the full onboard credit for the category. Promo codes NL1/N2A. Grill suites include a Hotel Charge prepaid at the suggested rate of $19 per person per day, and $200 in spa credit per suite. Solo Grill guests receive the full $200 spa credit. Those benefits are limited to the first and second berths. Separate onboard service charges apply. The offer is capacity-controlled. The page points to Cunard.com/TreatYourself. The wire image is Cunard.jpg. The text that was read does not name a photographer. This post does not use that file. The guest phone in the release is 1-800-728-6273.
+    outlet: "Cunard"
+    tier: 1
+    date: "7 Dec 2026"
+    url: "https://www.prnewswire.com/news-releases/cunards-treat-yourself-on-us-wave-season-offer-returns-with-up-to-30-off-select-voyages-302959367.html"
+    note: "Wire release. The $1,000 line and the $19 hotel charge are in this text. Read 8 Dec 2026."
+  - claim: >-
+      Cunard offer page at cunard.com/TreatYourself, read 8 Dec 2026. The header says up to 30 percent off, up to $700 onboard credit per stateroom, a reduced deposit, a spa credit of $200 per suite, and a hotel charge valued at $19 per person per day when you reserve a Grill suite. Offer ends 1 Mar 2027. A Canada and New England module prints Fares from $1259. The terms block does not tie that figure to a named sailing. This post does not use $1259. Marketing text says combining a drinks package, Wi-Fi, and dining credit before sailing can save up to 30 percent versus buying them onboard. That percent is not the fare discount. The terms block says the offer is for new bookings from 8 Dec 2026 through 1 Mar 2027, code NL1/N2A, for residents of the 50 United States, the District of Columbia, Canada, Bermuda, Puerto Rico, and Mexico who are 21 or older. It is capacity-controlled, may not be combined with other offers aside from those listed, and says that once a guest books, changes or refunds may not be permitted. Savings apply to the voyage-fare portion of Launch Fares and exclude government taxes and fees and required cruise fees and expenses. Launch Fares are offering fares and may not have been in effect for the past 90 days or have resulted in sales in all categories. The onboard-credit terms say up to $700 per stateroom, $350 per person, based on a Queens Grill suite on voyages of 8 to 21 nights. Amounts vary by length and category and are not available in oceanview or inside staterooms. The credit does not apply to third or fourth berths. Single occupancy, or a guest paying the single supplement, receives the per-stateroom amount. The text says per-person amounts are given below that paragraph. The terms prose that was read does not print $1,000. The deposit heading is 50 percent reduced refundable deposit. The amount is 12.5 percent of the total voyage price within three days for voyages of 30 nights or less, and 10 percent for voyages of 31 nights or longer. It does not apply inside final payment and is not combinable with other reduced-deposit offers. The hotel-charge block says Cunard prepays a suggested $19 per person per day for Grill suites, code HG2, and that the offer applies to new Grill bookings on voyages included in the Fall Savings Event promotion only. It is not for third or fourth berths, has no cash value, and is discretionary. The spa block says up to $200 onboard credit per stateroom, $100 per person, for a Queens Grill or Princess Grill suite, code HS2. Singles receive the per-stateroom amount. It does not apply to third or fourth berths. Luggage Forward is 10 percent off shipping with code CUNWAVE, booked by 1 Mar 2027, and the discount does not apply to taxes or fees. The page image filename includes press-service. The text that was read does not name a photographer. This post does not use that file.
+    outlet: "Cunard"
+    tier: 1
+    date: "8 Dec 2026"
+    url: "https://www.cunard.com/TreatYourself"
+    note: "Live offer page. Agrees on the window, the 30 percent fare cut, the $700 headline, and the 12.5 percent and 10 percent deposit. The $1,000 line is not in the terms prose that was read. The hotel-charge block points at the Fall Savings Event. Read 8 Dec 2026."
+  - claim: >-
+      Cruise Industry News, 8 Dec 2026, no byline in the article text that was read. Cunard is bringing back Treat Yourself, On Us, with up to 30 percent off Launch Voyage Fares, up to $700 in onboard credit per stateroom, and a 50 percent reduced refundable deposit. New bookings run from 8 Dec 2026 through 1 Mar 2027, on select voyages departing between May 2027 and Jan 2029. Solo travelers get the full onboard credit and the full $200 spa credit in a Princess Grill or Queens Grill suite. Onboard credit is for a balcony or higher. A Queens Grill suite can receive $700 on eligible voyages of eight to 21 nights and $1,000 on eligible voyages of 54 nights or longer. Princess Grill and Queens Grill bookings include the Hotel Charge and $200 in spa credit per suite. The article repeats the four example voyages and the dates. It says guests can add a Signature Package or a Premium Signature Package, and that White Star Luggage Service booked by 1 Mar 2027 saves 10 percent through Luggage Forward with code CUNWAVE. It does not print 12.5 percent, 10 percent, $19, the three-day deposit deadline, or the residency list. The page image file is Cunard-Queen-Elizabeth-Sun.jpg. The article text that was read does not name a photographer. This post does not use that file.
+    outlet: "Cruise Industry News"
+    tier: 2
+    date: "8 Dec 2026"
+    url: "https://cruiseindustrynews.com/cruise-news/2026/12/cunard-brings-back-treat-yourself-on-us-wave-season-offer/"
+    note: "Restates the wire, including the $1,000 line. It does not print the deposit percentages. Read 8 Dec 2026."
+---
+
+Cunard has opened Treat Yourself, On Us for new bookings. [The PR Newswire release](https://www.prnewswire.com/news-releases/cunards-treat-yourself-on-us-wave-season-offer-returns-with-up-to-30-off-select-voyages-302959367.html), Santa Clarita, 7 Dec 2026 at 11:28 a.m. ET, sets the window from 8 Dec 2026 through 1 Mar 2027. [The offer page](https://www.cunard.com/TreatYourself), read 8 Dec, prints the same end date. [Cruise Industry News](https://cruiseindustrynews.com/cruise-news/2026/12/cunard-brings-back-treat-yourself-on-us-wave-season-offer/) wrote up the release on 8 Dec.
+
+The wire image does not name a photographer in the text that was read. The offer-page image filename does not either. This post does not use either file.
+
+## What you can book, and until when
+
+Both the release and the offer page limit this to new bookings. The offer page adds a residency line the release does not print. You have to be 21 or older and live in the 50 U.S. states, the District of Columbia, Canada, Bermuda, Puerto Rico, or Mexico. The code on both is NL1/N2A.
+
+The voyages in the release sail from May 2027 through Jan 2029. The release says the offer spans Queen Mary 2, Queen Elizabeth, Queen Victoria, and Queen Anne, in Europe, the Mediterranean, Canada, the Caribbean, on transatlantic crossings, and on World Voyage segments. It says the offer is capacity-controlled and applies to select voyages and stateroom categories.
+
+The offer page says that once you book under this offer, changes or refunds may not be permitted. The deposit section on that same page still calls the deposit refundable. This post does not collapse those two sentences into one rule.
+
+## The 30 percent, the credit, and the deposit
+
+The release says savings of up to 30 percent apply to the voyage-fare portion of Launch Voyage Fares. The offer page says the same thing and adds that the cut excludes government taxes and fees and required cruise fees and expenses. It says a Launch Fare is an offering fare and may not have been in effect for the past 90 days. Neither page prints a dollar cruise fare for a named sailing in the terms text that was read.
+
+Onboard credit, in the release, starts at a balcony and varies by length and category. The lede caps the headline figure at $700 per stateroom. The offer page's credit terms say up to $700 per stateroom, which they also print as $350 per person, based on a Queens Grill suite on a voyage of 8 to 21 nights. They say the credit is not available in an oceanview or an inside, and that it does not apply to a third or fourth berth. A single, or a guest paying the single supplement, receives the per-stateroom amount.
+
+The release also says a Queens Grill suite can receive $1,000 on an eligible voyage of 54 nights or longer. Cruise Industry News repeats that figure. The offer-page terms that were read do not print $1,000. This post does not treat $1,000 as the booking rule.
+
+The release says that, for the first time, a solo traveler gets the full onboard credit for the stateroom, and the full $200 spa credit in a Princess Grill or Queens Grill suite. The offer page's spa block says up to $200 per stateroom, which it also prints as $100 per person, on a Queens Grill or Princess Grill suite, and that a single receives the per-stateroom amount. The spa code on the offer page is HS2. The release does not print HS2.
+
+The deposit heading on both is a 50 percent reduced refundable deposit. Both then print the amount due: 12.5 percent of the total voyage price on a voyage of 30 nights or fewer, and 10 percent on a voyage of 31 nights or longer. The offer page says "30 nights or less" and adds that the deposit is due within three days. It does not apply to a booking made inside final payment, and it is not combinable with another reduced-deposit offer. Neither page prints the deposit rate those percentages are cut from.
+
+## The $19 hotel charge does not match across Cunard's own pages
+
+The release says an eligible Princess Grill or Queens Grill booking includes the Hotel Charge, prepaid at a suggested $19 per person per day, for the first and second berths. Separate onboard service charges still apply.
+
+The offer page's hotel-charge block also prints $19 and code HG2. It then says the block applies to new Grill bookings on voyages included in the Fall Savings Event promotion only. Fall Savings is a different offer. This post does not tell you the $19 is included on a Treat Yourself booking.
+
+## Four voyages the release names
+
+The release does not say these four are the only eligible sailings. It names them as highlights.
+
+Queen Elizabeth's example is a seven-night Eastern Mediterranean voyage that sets sail on 14 May 2027, with Barcelona and Istanbul named. Queen Anne's is a seven-night Norwegian fjords roundtrip from Southampton on 20 June 2027. The release prints no fjord port list. Queen Mary 2's is a seven-night crossing from New York to Southampton on 14 June 2027, which the release ties to the ship after her refurbishment. A separate post has the dry-dock dates. This release does not reprint them. Queen Victoria's is a 14-night British Isles roundtrip from Southampton on 27 June 2027. The release names Edinburgh, a Loch Ness tour from Invergordon, and an evening departure from Liverpool.
+
+Luggage Forward is the part both the release and the offer page print the same way. If you book the cruise and White Star Luggage Service by 1 Mar 2027, the shipping cost is 10 percent off with code CUNWAVE. The discount does not apply to taxes or fees.
+
+## If you are pricing a Cunard cruise
+
+The window that both pages print runs through 1 Mar 2027, and it is for a new booking. The deposit figures that both pages print are 12.5 percent and 10 percent. The $1,000 credit is in the release and not in the terms prose that was read. The $19 hotel charge is pointed at a different promotion on the offer page. The guest phone in the release is 1-800-728-6273.
