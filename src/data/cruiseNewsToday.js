@@ -542,4 +542,19 @@ Norwegian's CruiseFirst page, read 10 Dec 2026, says the program ended that day 
 
 If you are pricing Princess, match the Come Aboard dates before you use the Last Minute table. If you want a Carnival FunPack, the page wants a sailing that leaves on or after 12 Dec and a purchase at least three days before you sail. If you want MSC from Miami, Port Canaveral, or Galveston for winter 2028-29, the releases say those homeports are open now, and they print no fare. If you hold a CruiseFirst credit, the program page says you can still apply it. If you have not bought one, that page says the sale ended on 10 Dec.`,
   },
+  '2026-12-12': {
+    description: 'Dec. 12 cruise news: PortMiami berth rebuild, Seven Seas Prestige delivery, Azamara river cruising, and a Carnival Clean Water Act settlement.',
+    answer: 'On Dec. 12, 2026 four stories published. Miami-Dade commissioners approved a rebuild of six PortMiami cruise berths for up to $790.9 million. Regent took delivery of Seven Seas Prestige and sets first guests for 28 Dec. Azamara will start river cruising in April 2029. Carnival agreed to a $10.1 million Clean Water Act penalty, which a court must still approve.',
+    summary: `Dec. 12, 2026 has four stories. Open each link for the named source and the date it was checked. This page only restates those posts.
+
+Miami-Dade County commissioners approved a design-build agreement with OHLA USA on 8 Dec 2026 to rebuild the North Bulkhead that serves six PortMiami cruise berths. The county memo caps the price at $790,863,194.27. The work covers about 7,168 feet of bulkhead. Marine work on Berth 1 is scheduled to start in March 2027, one berth is planned per off-season, and the World Ports Organization reports final completion in June 2032. The sources read do not list which berths close in which months.
+
+Fincantieri handed Seven Seas Prestige to Regent Seven Seas Cruises on 11 Dec 2026. Regent lists 409 suites and 630 crew. Her first guests board on 28 Dec 2026 for an 11-night round trip from Miami. Luxury Travel Report says Regent cancelled the 13 Dec inaugural voyage in the fall. Regent will christen her in Los Angeles in February 2027.
+
+Azamara announced on 10 Dec 2026 that it will add Rhine and Danube river cruises from April 2029 on two Concordia Damen ships. Two more ships follow in 2030, with an option for two in 2031. Reservations open in spring 2027. Itineraries, capacity, and fares are not out.
+
+Carnival Corporation agreed on 10 Dec 2026 to pay a $10.1 million civil penalty over alleged Clean Water Act violations on 88 ships between April 2017 and December 2025. Noncompliant ships must pause open-loop scrubber washwater discharges in U.S. waters until each ship shows compliance. Carnival says it disagrees with the government's description. A federal court and a 30-day comment period are still ahead.
+
+If you sail from Miami, watch your cruise line for berth notices. If you hold Regent's 13 Dec inaugural, use your own Regent notice for refund terms. If you want a 2029 river cruise, wait for Azamara's spring 2027 booking details.`,
+  },
 };
