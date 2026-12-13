@@ -6,6 +6,7 @@ import Sources from '../../../components/Sources.astro';
 import { formatEasternISO } from '../../../utils/etDate.js';
 import { publicInstant } from '../../../utils/publicInstant.js';
 import { mentionsShip, storiesForShip } from '../../../utils/hubStories.js';
+import { byPublishDate } from '../../../utils/byPublishDate.js';
 import { shipShortAnswer } from '../../../utils/shipShortAnswer.js';
 import { shipHub, shipPageIncludesProduct } from '../../../utils/shipHub.js';
 import { canonicalLinks } from '../../../utils/siteRedirects.js';
@@ -24,10 +25,11 @@ const reviewLinks = canonicalLinks(
   (p) => `/reviews/${p.id}/`,
 );
 const allGuides = await getCollection('guides');
-const taggedGuides = allGuides.filter((g) => mentionsShip(g.data.ships, d));
-const relatedGuides = hub
-  ? taggedGuides
-  : allGuides.filter((g) => mentionsShip(g.data.ships, d) || (g.data.line && g.data.line === lineName)).slice(0, 4);
+const taggedGuides = allGuides.filter((g) => mentionsShip(g.data.ships, d)).sort(byPublishDate);
+const lineGuides = allGuides
+  .filter((g) => g.data.line && g.data.line === lineName && !mentionsShip(g.data.ships, d))
+  .sort(byPublishDate);
+const relatedGuides = hub ? taggedGuides : [...taggedGuides, ...lineGuides].slice(0, 4);
 const sisters = (await getCollection('ships')).filter((x) =>
   x.data.line === d.line && x.data.shipClass === d.shipClass && x.data.id !== d.id).slice(0, 4);
 const news = storiesForShip(await getCollection('news'), d);
