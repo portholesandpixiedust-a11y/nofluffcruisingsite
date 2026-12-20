@@ -1,14 +1,18 @@
 ---
-title: "No Fluff Cruise News, 20 Dec 2026: Norwegian fares, Icon 8 and 9, Celebrity Nirvana"
-description: "A watch-along for Episode 1 of No Fluff Cruise News on 20 Dec 2026. Norwegian's four fare types, Icon 8 and Icon 9, Celebrity's Nirvana Series, the Azamara Pursuit search, and four quick hits."
+title: "Norwegian Cruise Line's Cheapest Fare Has a Catch"
+description: "A watch-along for No Fluff Cruise News on 20 Dec 2026. Norwegian's four fare types, Icon 8 and Icon 9, Celebrity's Nirvana Series, the Azamara Pursuit search, and four quick hits."
 tldr: "Norwegian's four fare types apply to new bookings from 10 Dec 2026, and CruiseFirst credits are no longer for sale. Royal Caribbean Group confirmed Icon 8 for 2031 and Icon 9 for 2032, and Celebrity ordered two Nirvana Series ships for 2031 and 2033, with financing still a condition on both orders."
 answer: "Episode 1 of No Fluff Cruise News covers Norwegian's Essential, Early Advantage, Flexible, and Select fares for new bookings from 10 Dec 2026. Royal Caribbean Group confirmed Icon 8 and Icon 9 at Meyer Turku for 2031 and 2032. Celebrity ordered two Nirvana Series ships for 2031 and 2033. A passenger went overboard from a Napier to Gisborne sailing in the early hours of 17 Dec New Zealand time, and the 17 Dec 1News report said the search was underway. Quick hits cover Royal Caribbean dining fees, Sky Princess Sanctuary Collection, Carnival Liberty in Brooklyn, and Norwegian's 60th anniversary."
 presenter: Matthew
-publishDate: 2026-12-20T09:00:00-05:00
+publishDate: 2026-12-20T10:01:04-05:00
 topics: [Money, Ships, Policies]
 ships: ["Legend of the Seas", "Celebrity Xcel", "Carnival Liberty"]
-heroImage: "https://wsrv.nl/?url=https%3A%2F%2Froyalcaribbeanmedia.com%2Ffiles%2Fimage%2F2026-Dec-14-Mon%2FRCI_LE_20260620_BRAND_JGraham_O-CAM_Aerial_Night_FWD_TopDeck_0306_RT-1_md_1.jpg&w=1280&output=jpg"
-heroCredit: "Photo: Royal Caribbean Group newsroom, 14 Dec 2026 · file RCI_LE_20260620_BRAND_JGraham_O-CAM_Aerial_Night_FWD_TopDeck_0306_RT-1_md_1.jpg · hull reads LEGEND OF THE SEAS · aerial at sunset · placeholder until the YouTube thumbnail is live · https://www.royalcaribbeangroup.com/icon-8-and-9"
+heroImage: "https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F975yzXYYTAE%2Fmaxresdefault.jpg&w=1280&output=jpg"
+heroCredit: "Still: No Fluff Cruising, \"Norwegian Cruise Line's Cheapest Fare Has a Catch\" · YouTube thumbnail · Norwegian Aura at sea, THE FINE PRINT on screen · https://www.youtube.com/watch?v=975yzXYYTAE"
+video:
+  id: 975yzXYYTAE
+  title: "Norwegian Cruise Line's Cheapest Fare Has a Catch"
+  duration: "12:45"
 faq:
   - q: "What do Norwegian's new fare types change on a booking?"
     a: "From 10 Dec 2026, Essential is the guarantee fare, Early Advantage lets you pick a cabin with a nonrefundable deposit, Flexible keeps a refundable deposit, and Select is paid in full. Deposits run $100 to $450 a person. Suites and The Haven are 10 percent of the fare."
@@ -108,7 +112,7 @@ sources:
     tier: 1
     date: "14 Dec 2026"
     url: "https://www.royalcaribbeangroup.com/icon-8-and-9"
-    note: "Hero image on this guide is that newsroom photo, used as a placeholder until the YouTube thumbnail is live."
+    note: "The 19 Dec read of this page supplied the earlier placeholder hero. The live guide now uses the YouTube thumbnail."
   - claim: >-
       Meyer Turku news, published 14 Dec 2026, Royal Caribbean Group confirms order with Meyer Turku for
       Icon 8 and 9. Delivery 2031 and 2032. These orders remain subject to customary conditions, including
@@ -132,7 +136,7 @@ sources:
     tier: 1
     date: "16 Dec 2026"
     url: "https://finance.yahoo.com/media-advertising/articles/following-award-winning-edge-series-130000366.html"
-    note: "Original release: https://www.prnewswire.com/news-releases/following-the-award-winning-edge-series-celebrity-cruises-unveils-nirvana-its-most-revolutionary-ship-class-yet-302969247.html. Yahoo copy read 19 Dec 2026."
+    note: "Yahoo copy of the PR Newswire release, read 19 Dec 2026. The original release is on prnewswire.com."
   - claim: >-
       Royal Caribbean Blog, Matt Hochberg, updated 16 Dec 2026. Two ships ordered, options for four more,
       Chantiers de l'Atlantique, Nirvana Series, first delivery 2031, second 2033. About 179,000 gross tons
@@ -245,7 +249,7 @@ sources:
     tier: 2
     date: "16 Dec 2026"
     url: "https://www.travelpulse.com/news/cruise/norwegian-cruise-line-giving-away-60-sailings-during-anniversary-celebrations"
-    note: "Single Tier 2 source for the 60-cruise giveaway and the rhinestone ducks. This page did not find a Norwegian newsroom release that prints those two plans."
+    note: "TravelPulse reported the giveaway and the ducks on 16 Dec 2026. Norwegian's own newsroom release the same day is the Tier 1 source used on this page."
   - claim: >-
       Episode rundown for Entitled Cruiser of the Week, checked for the 17 Dec 2026 shoot. A Jewel of the
       Seas guest post described a group playing cards at full tables for 8 days while other guests hunted
@@ -266,20 +270,68 @@ sources:
     date: "15 Dec 2026"
     url: "https://www.businesstoday.com.my/2026/12/15/a-new-legacy-of-ultra-luxury-begins-regent-seven-seas-cruises-takes-delivery-of-seven-seas-prestige/"
   - claim: >-
-      Channel RSS for UCVNPtoOinwYpZLTGo9Ebk4Q, read 19 Dec 2026. Newest public entry is LZsevH7Rtyw,
-      published 2026-12-16T14:00:13+00:00. No Fluff Cruise News Episode 1 was not in the public feed on
-      that read. This guide omits the video block until the YouTube ID is live.
-    outlet: "YouTube (channel RSS)"
+      Channel RSS for UCVNPtoOinwYpZLTGo9Ebk4Q, read 20 Dec 2026. Newest public entry is 975yzXYYTAE,
+      title Norwegian Cruise Line's Cheapest Fare Has a Catch, published 2026-12-20T15:01:04+00:00,
+      which is 10:01:04 a.m. Eastern Standard Time. The description covers Norwegian's four fare types,
+      Icon 8 and Icon 9, Celebrity's Nirvana Series, the Azamara Pursuit search, the four quick hits,
+      Entitled Cruiser of the Week, and a viewer question. Description timestamps: 0:00 No Fluff News
+      Intro, 00:24 Story #1, 03:54 Story #2, 06:03 Story #3, 07:51 Story #4, 08:29 Quick Hit Cruise
+      News, 10:31 Entitled Cruiser of the Week, 11:35 Viewer Question. The description booking link is
+      https://nofluffcruising.membercruises.com/home-page. oEmbed the same day returned the same title,
+      author_name No Fluff Cruising, and thumbnail_url https://i.ytimg.com/vi/975yzXYYTAE/hqdefault.jpg.
+      A request for maxresdefault.jpg returned HTTP 200. The watch page listed duration 12:45.
+    outlet: "YouTube"
     tier: 1
-    date: "19 Dec 2026"
-    url: "https://www.youtube.com/feeds/videos.xml?channel_id=UCVNPtoOinwYpZLTGo9Ebk4Q"
+    date: "20 Dec 2026"
+    url: "https://www.youtube.com/watch?v=975yzXYYTAE"
+    note: "Channel RSS, oEmbed, and the watch page, all read 20 Dec 2026. Thumbnail used here is the maxresdefault image for 975yzXYYTAE."
+  - claim: >-
+      Auto-captions for 975yzXYYTAE, opened from the watch page on 20 Dec 2026. Viewer Question: Duke N
+      on TikTok asks which cruise Matthew is most looking forward to in 2027. Matthew says Carnival
+      Festivale at the end of May. He says they have not been on Carnival in multiple years, and that
+      he wants to see what Carnival has done to change the experience for people who stepped away from
+      the brand. Close: he points viewers to the seven-day Star of the Seas review on the channel.
+    outlet: "YouTube (auto-captions)"
+    tier: 1
+    date: "20 Dec 2026"
+    url: "https://www.youtube.com/watch?v=975yzXYYTAE"
+    note: "Caption mishears corrected here only where the description or another source confirms the word: Norwegian Aura, Meyer Turku, Chantiers de l'Atlantique, Azamara Pursuit, Napier, Gisborne, Carnival Festivale."
+  - claim: >-
+      Norwegian Cruise Line newsroom release, Miami, 16 Dec 2026. The line is celebrating its 60th
+      anniversary from December 2026 through 2027 with 60 cruise giveaways. Later in 2027, travelers
+      can look forward to an NCL-hosted sweepstakes with cruise prizes. NCL will introduce limited-edition
+      rhinestone encrusted collectible ducks. During 2027, the ducks will begin to appear throughout
+      the NCL fleet for guests to find.
+    outlet: "Norwegian Cruise Line"
+    tier: 1
+    date: "16 Dec 2026"
+    url: "https://www.ncl.com/newsroom/norwegian-cruise-line-celebrates-60th-anniversary-with-60-cruise-giveaways-and-exclusive-guest-experiences"
+videosReferenced:
+  - title: "Star of the Seas Gave Us a Reality Check"
+    id: "sCFXF0mTGmc"
+watchNext:
+  title: "Star of the Seas Gave Us a Reality Check"
+  id: "sCFXF0mTGmc"
 ---
 
 Norwegian's four fare types apply to new bookings from 10 Dec 2026. Essential is the cheapest fare, and Norwegian picks the cabin. Early Advantage lets you pick the cabin, with a nonrefundable deposit. Flexible keeps a refundable deposit. Select is the close-in fare.
 
-This page is the watch-along for Episode 1 of No Fluff Cruise News, presented by Matthew Laamanen. The YouTube video is set for Sunday, 20 Dec 2026, at 9:00 a.m. Eastern. The video ID and thumbnail go on this page once the upload is live. The sections below follow the 17 Dec rundown, in that order.
+This page is the watch-along for No Fluff Cruise News, presented by Matthew Laamanen. The video went live on 20 Dec 2026 at 10:01 a.m. Eastern. Watch it above. The sections below follow the chapter order.
 
 Figures below were checked on 19 Dec 2026 unless a sentence names another date. Prices and policies go stale. Read the live terms on your booking before you pay.
+
+## Chapters
+
+These times are the chapter marks in the YouTube description, read from the channel feed on 20 Dec 2026. The watch page lists the video at 12:45.
+
+- 0:00 No Fluff News Intro
+- 0:24 Story #1, Norwegian's new fare types
+- 3:54 Story #2, Royal Caribbean Icon 8 and Icon 9
+- 6:03 Story #3, Celebrity Nirvana Series
+- 7:51 Story #4, Azamara Pursuit overboard search off New Zealand
+- 8:29 Quick Hit Cruise News
+- 10:31 Entitled Cruiser of the Week
+- 11:35 Viewer Question
 
 ## Norwegian's new fare types (FARES)
 
@@ -345,7 +397,7 @@ A booking made before the ship's available-to-book date keeps the original fare.
 
 ### Norwegian's 60th anniversary (SIXTY)
 
-[TravelPulse](https://www.travelpulse.com/news/cruise/norwegian-cruise-line-giving-away-60-sailings-during-anniversary-celebrations), Sarah Kuta, 16 Dec 2026, says Norwegian plans to give away 60 cruises in 2027. The same story says limited-edition, rhinestone-covered collectible ducks will be hidden throughout the fleet for guests to find. That giveaway and the ducks rest on TravelPulse. This page did not find a Norwegian newsroom release that prints those two plans.
+[Norwegian's newsroom](https://www.ncl.com/newsroom/norwegian-cruise-line-celebrates-60th-anniversary-with-60-cruise-giveaways-and-exclusive-guest-experiences), 16 Dec 2026, says the line is celebrating its 60th anniversary through 2027 with 60 cruise giveaways. Later in 2027, Norwegian plans an NCL-hosted sweepstakes with cruise prizes. The same release says limited-edition rhinestone collectible ducks will begin to appear throughout the fleet during 2027 for guests to find. [TravelPulse](https://www.travelpulse.com/news/cruise/norwegian-cruise-line-giving-away-60-sailings-during-anniversary-celebrations), Sarah Kuta, 16 Dec 2026, reported the same giveaway and the ducks. The longer write-up is [Norwegian Cruise Line marks 60 years with 60 cruise giveaways and 2027 events](/news/norwegian-cruise-line-60th-anniversary-giveaways-2027/).
 
 ## Entitled Cruiser of the Week (ENTITLED)
 
@@ -353,8 +405,10 @@ The 17 Dec rundown uses a Jewel of the Seas guest post. The poster described a g
 
 ## Viewer Question and what to watch next
 
-The Viewer Question segment is TBD. This page is ready for the filmed question once the episode is live.
+Duke N on TikTok asked which cruise Matthew is most looking forward to in 2027. Matthew's answer in the video is Carnival Festivale at the end of May 2027. He says they have not sailed Carnival in several years, and that he wants to see what Carnival has done to change the experience for cruisers who stepped away from the brand.
 
-What to watch next: Regent Seven Seas Cruises takes the first guests on Seven Seas Prestige on 28 Dec 2026. [Business Today](https://www.businesstoday.com.my/2026/12/15/a-new-legacy-of-ultra-luxury-begins-regent-seven-seas-cruises-takes-delivery-of-seven-seas-prestige/), Savyna, 15 Dec 2026, says that maiden voyage is an 11-night round trip from Miami, with calls in Mexico, Guatemala, Belize, Honduras, Jamaica, and the Cayman Islands. The earlier delivery post is [Regent takes delivery of Seven Seas Prestige, first guests 28 Dec](/news/seven-seas-prestige-delivered-first-guests-december-28-2026/).
+What to watch next: Matthew points viewers to the seven-day Star of the Seas review, [Star of the Seas Gave Us a Reality Check](https://www.youtube.com/watch?v=sCFXF0mTGmc). The site write-up is [Star of the Seas Review: The Reality Check](/guides/star-of-the-seas-review/).
+
+Also on the calendar: Regent Seven Seas Cruises takes the first guests on Seven Seas Prestige on 28 Dec 2026. [Business Today](https://www.businesstoday.com.my/2026/12/15/a-new-legacy-of-ultra-luxury-begins-regent-seven-seas-cruises-takes-delivery-of-seven-seas-prestige/), Savyna, 15 Dec 2026, says that maiden voyage is an 11-night round trip from Miami, with calls in Mexico, Guatemala, Belize, Honduras, Jamaica, and the Cayman Islands. The earlier delivery post is [Regent takes delivery of Seven Seas Prestige, first guests 28 Dec](/news/seven-seas-prestige-delivered-first-guests-december-28-2026/).
 
 If you want a fare check on a sailing you are pricing, the channel's free quote link is [nofluffcruising.membercruises.com/home-page](https://nofluffcruising.membercruises.com/home-page). Read the fare rules on the line's own terms before you pay a deposit.

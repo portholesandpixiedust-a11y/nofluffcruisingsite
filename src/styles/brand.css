@@ -175,8 +175,8 @@ tbody tr:nth-child(even){background:var(--sunk)}
 .tier{display:inline-block;font-family:var(--fm);font-size:9.5px;letter-spacing:.06em;padding:2px 6px;border-radius:2px;margin-right:8px}
 .t1{background:var(--navy);color:#fff}
 .t2{background:var(--sunk);color:var(--ink-2);border:1px solid var(--line-2)}
-.sources .claim{font-family:var(--fu);font-weight:600;font-size:14px}
-.sources .src{color:var(--ink-2);font-size:14.5px}
+.sources .claim{font-family:var(--fu);font-weight:600;font-size:14px;overflow-wrap:anywhere}
+.sources .src{color:var(--ink-2);font-size:14.5px;overflow-wrap:anywhere}
 .sponsor{border:1px dashed var(--line-2);border-radius:4px;padding:17px 19px;margin:32px 0;background:var(--sunk)}
 .sponsor .tag{font-family:var(--fm);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-3);display:block;margin-bottom:8px}
 .sponsor h2{font-family:var(--fu);font-size:16px;margin:0 0 7px}
