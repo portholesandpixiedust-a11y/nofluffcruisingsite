@@ -675,4 +675,19 @@ Orient Express Sailing Yachts says Orient Express Olympian is due for delivery i
 
 If you hold a Carnival cruise, the 2033 class does not move it. If you are on Disney Fantasy this week, Cruise Hive reported no apparent delay as of 20 Dec. If you want Seabourn's 2029 Arctic or Olympian's 2027 season, check the fare on the sailing you want.`,
   },
+  '2026-12-22': {
+    description: 'Dec. 22 cruise news: MSC New Frontier ships, a Royal Caribbean dining limit, Port Everglades to 2030, and Silversea leaving Amex.',
+    answer: 'On Dec. 22, 2026 four stories published. MSC Cruises signed Meyer Werft contracts for four New Frontier ships due from 2030. Royal Caribbean limited Unlimited Dining Package holders to one specialty reservation per meal period. Royal Caribbean Group extended Port Everglades through 2030. Silversea leaves the Amex cruise program for new bookings from 1 Jan 2027.',
+    summary: `Dec. 22, 2026 has four stories. Open each link for the named source and the date it was checked. This page only restates those posts.
+
+MSC Cruises confirmed on 21 Dec 2026 that it signed shipbuilding contracts with Meyer Werft in Papenburg, Germany, for four New Frontier class ships, with options for two more. The first ship is due in 2030, then one a year through 2033. Each ship is about 177,000 gross tons with a maximum of 5,400 guests. Propulsion is LNG, supported by a battery system. MSC says the ships are designed for smaller ports, with a family district, more complimentary dining, the largest MSC Yacht Club ever, and more space per guest. Cruise Hive says the two optional ships could follow in 2034 and 2035. MSC has not announced itineraries, ship names, or fares. A cruise you already hold does not change.
+
+Royal Caribbean Blog on 21 Dec 2026 says Unlimited Dining Package terms on Cruise Planner now limit guests to one specialty dining reservation per meal period. Additional reservations for the same meal period cannot be made onboard. You can still book lunch on a sea day, where available, plus dinner later that day. The blog says the wording covers reservations, and it does not say walk-in venues such as Playmakers are banned. The change follows 9 Dec enforcement of $25 and $50 specialty dining fees. Royal Caribbean did not issue an official comment. Those claims rest on that one Royal Caribbean Blog article.
+
+Seatrade Cruise News on 22 Dec 2026 says Broward County commissioners approved the Fifth Amendment to Royal Caribbean Group's Port Everglades agreement, extending it through 30 Sep 2030. Guaranteed minimum annual passenger movements rise 15 percent to 1.5 million. The four-year term is projected to generate at least $3.1 billion across Royal Caribbean International, Celebrity Cruises, and Silversea. A five-year renewal option could run through 2035. Port Everglades recorded 5.38 million cruise guests in fiscal year 2026. Those figures rest on that one Seatrade article. A booked sailing does not move.
+
+Travel Weekly on 21 Dec 2026 says Silversea Cruises is leaving the American Express Cruise and Yacht Collection because American Express removed cardholder benefits for travel advisor bookings. The exit covers new bookings on and after 1 Jan 2027. ASTA said Silversea is the first supplier to withdraw from one of those programs since the 15 Sep 2026 direct-booking rule. Those claims rest on that one Travel Weekly article.
+
+If you hold Unlimited Dining, book one specialty reservation per meal period. If you want a New Frontier cruise, wait for names and fares. If you book Silversea after 1 Jan 2027, do not assume the old Amex benefit still applies.`,
+  },
 };
