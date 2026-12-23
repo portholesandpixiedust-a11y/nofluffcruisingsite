@@ -690,4 +690,19 @@ Travel Weekly on 21 Dec 2026 says Silversea Cruises is leaving the American Expr
 
 If you hold Unlimited Dining, book one specialty reservation per meal period. If you want a New Frontier cruise, wait for names and fares. If you book Silversea after 1 Jan 2027, do not assume the old Amex benefit still applies.`,
   },
+  '2026-12-23': {
+    description: 'Dec. 23 cruise news: Disney 2026 guest record, Corazul crew leaving Brazil, Viking 2028 Rhine cruise, and a Virgin cabaret sequel.',
+    answer: 'On Dec. 23, 2026 four stories published. Disney Cruise Line said 2026 was its busiest guest year, with no passenger total. Corazul set a 23 Dec deadline for hotel crew to leave Buenavista in Brazil. Viking opened a 10-day 2028 Rhine cruise. VV Insider reported a Virgin dinner cabaret sequel still unannounced by the line.',
+    summary: `Dec. 23, 2026 has four stories. Open each link for the named source and the date it was checked. This page only restates those posts.
+
+Disney Experiences on 22 Dec 2026 says Disney Cruise Line welcomed more guests in 2026 than in any single year in its history, across more than 600 voyages. The fleet sailed more than 630,000 nautical miles to over 30 countries and over 75 ports. Disney tied the growth to the March debut of Disney Adventure in Singapore and the first full year of Disney Destiny from Fort Lauderdale. Cruise Hive on 23 Dec says Disney did not release a passenger total and that eight ships sailed those voyages. Cruise Industry News on 23 Dec says Destiny welcomed first paying guests on 20 Nov 2025. Disney Experiences lists more than 18,000 cast and crew from over 80 countries, over 6 million ice cream cones, 1.3 million Mickey Premium Bars, more than 3,000 Walt Disney Theatre shows, and five more ships toward a 13-ship fleet by late 2030, starting with Disney Believe on 18 Dec 2027. Tracy Wilson credited crew members. A Disney cruise you already hold does not change.
+
+The Maritime Executive on 22 Dec 2026 says failed Brazilian start-up Corazul Cruises set 23 Dec as the deadline for hotel department crew to leave Buenavista, formerly Piano Land. About 430 hospitality crew out of about 600 are being sent home after Corazul canceled operations on 4 Dec. A labor court on 16 Dec ordered back wages, a penalty, and repatriation flights. Labor authorities sought $1.76 million. A later injunction named the ship, Corazul, its Chinese owners, and the management company after reports of low fuel, water shortages, rationed food, and no air conditioning. A Santos court barred the ship from leaving Brazil until a dispute with R11 is settled. Those claims rest on that one Maritime Executive article.
+
+Cruise Industry News and Seatrade Cruise News on 22 Dec 2026 say Viking opened bookings for a 10-day Rhine Castles and Culture itinerary for 2028, sailing either way between Amsterdam and Basel. The route includes Gorinchem, Düsseldorf, Boppard, Wiesbaden, Worms, and Rheinmünster, with eight included guided tours. Seatrade lists overnight stays in Amsterdam, Basel, and Wiesbaden. Cruise Industry News says Viking added 190-guest Rhine ships Viking Sjofn in November and Viking Halogi in December. Neither article prints a fare.
+
+VV Insider on 22 Dec 2026 says The 7 Fingers is casting It's a Ship Show! The Sea-Quel for Virgin Voyages, with contracts of two to six months across 2027 and 2028 and the earliest start on 3 Apr 2027. The original dinner cabaret runs in The Manor on Valiant Lady. Virgin has not announced a debut sailing, ship, or dinner format. Those claims rest on that one VV Insider article.
+
+If you hold a Disney cruise, the guest record does not move it. If you paid Corazul, watch the Brazil court cases. If you want the Viking Rhine trip, check the fare. If you sail Valiant Lady, wait for Virgin to name The Sea-Quel dates.`,
+  },
 };
