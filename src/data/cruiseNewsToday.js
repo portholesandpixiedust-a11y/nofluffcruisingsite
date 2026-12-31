@@ -808,4 +808,19 @@ Cruise Industry News on 30 Dec 2026 says MSC Virtuosa, MSC Divina, MSC Splendida
 
 If you sail Carnival Celebration that night, check Carnival for dress notes. If you hold a Hong Kong cruise, the Kai Tak handover is 2028. If you hold one of the six Rio ships, match the Copacabana plan to your itinerary.`,
   },
+  '2026-12-31': {
+    description: 'Dec. 31 cruise news: MSC Seaside skips Falmouth, Virgin scam tips, Beachcomber in Ponce, Fliggy New Year cruise bookings.',
+    answer: 'On Dec. 31, 2026 four stories published. MSC Seaside will skip Falmouth on New Year\'s Eve after a letter cited Cuba. Virgin Voyages emailed Sailors with scam tips. Beachcomber is in Ponce before a 9 Jan 2027 Miami debut. Fliggy said New Year outbound cruise bookings rose more than 170 percent.',
+    summary: `Dec. 31, 2026 has four stories. Open each link for the named source and the date it was checked. This page only restates those posts.
+
+Cruise Hive on 30 Dec 2026 says MSC Seaside, which left PortMiami on 28 Dec on a 7-night cruise, will skip Falmouth, Jamaica, on 31 Dec and spend New Year's Eve at sea. A stateroom letter cites the situation in Cuba and a longer route. Ocean Cay MSC Marine Reserve is extended to an overnight, from 8 a.m. on 29 Dec until noon on 30 Dec. MSC Falmouth shore excursions refund as onboard credit. Grand Cayman on 1 Jan and Cozumel on 2 Jan stay. Carnival and Princess say Caribbean sailings continue as planned. Cruise Hive on 30 Dec 2026 says the United States struck a naval shipyard in Havana on 28 Dec. This site's 29 Dec post covers the cruise-stock move. Travel Weekly's CLIA article could not be opened on 31 Dec. TravelPulse on 29 Dec quotes a CLIA statement shared with Travel Weekly that port calls had not been affected, a day before the Seaside skip.
+
+Cruise Hive on 29 Dec 2026 says Virgin Voyages emailed Sailors that day with scam tips. The messages use payment-failed or balance-due language and can include real booking details. Cruise Hive says there have been no recent reports of scam emails targeting Virgin guests. Ledger-Enquirer reported the same email on 30 Dec. Cruise Addicts on 31 Dec says Azamara warned of WhatsApp messages asking guests to verify reservations. This desk could not find that notice on azamara.com on 31 Dec. No Azamara data breach has been disclosed in that report. This site's 28 Dec post covers the Princess payment emails.
+
+CruiseMapper on 30 Dec 2026 says Margaritaville at Sea Beachcomber arrived in Ponce on 28 Dec and will stay until 2 Jan for inspections, certification, and crew training. El Nuevo Día on 29 Dec says the ship is in Ponce for that work. Margaritaville at Sea says first guests board in Miami on 9 Jan 2027. This site's earlier post covers the Costa Fortuna rename.
+
+Cruise Industry News on 31 Dec 2026 says Fliggy reported on 17 Dec that outbound cruise bookings for China's New Year holiday were up more than 170 percent year over year. Outbound group tours were up about 35 percent. The figures cover Fliggy's platform only and print no passenger or revenue totals. Yangtse Evening Post on 17 Dec prints the same cruise figure.
+
+If you hold the 28 Dec Seaside sailing, Falmouth is off. If a payment email arrives, check the booking yourself. If you hold Beachcomber on 9 Jan, confirm embarkation with the line. If you read the Fliggy figure, treat it as one site's data.`,
+  },
 };
