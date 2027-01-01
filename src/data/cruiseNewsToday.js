@@ -823,4 +823,19 @@ Cruise Industry News on 31 Dec 2026 says Fliggy reported on 17 Dec that outbound
 
 If you hold the 28 Dec Seaside sailing, Falmouth is off. If a payment email arrives, check the booking yourself. If you hold Beachcomber on 9 Jan, confirm embarkation with the line. If you read the Fliggy figure, treat it as one site's data.`,
   },
+  '2027-01-01': {
+    description: 'Jan. 1 cruise news: Celebrity account rules, Royal Caribbean 2026 totals, 15 new ships, CDC perfect scores.',
+    answer: 'On Jan. 1, 2027 four stories published. Celebrity Cruises will require two-factor authentication for new guest accounts in the New Year. Royal Caribbean counted 7.7 million guests and 206 ports in 2026. Fifteen new ships enter service in 2027. CDC records show 10 Royal Caribbean ships scored 100.',
+    summary: `Jan. 1, 2027 has four stories. Open each link for the named source and the date it was checked. This page only restates those posts.
+
+Cruise Hive on 31 Dec 2026 says Celebrity Cruises emailed guests that creating a guest account will require two-factor authentication in the New Year. Linking bookings will require the booking owner's confirmation. The email gives no start day beyond the New Year. It is unclear whether existing accounts must add two-factor authentication. The email told you to pay through your guest account when booking direct, or through your travel advisor if an agency holds the booking. Cruise Hive says the rules mirror Royal Caribbean's announced 2027 changes, and that Silversea has not confirmed a similar step. This site covered the Royal Caribbean rules on 29 Dec and the Princess phishing emails on 28 Dec. Every load-bearing Celebrity claim rests on that one Cruise Hive report.
+
+Royal Caribbean Blog on 31 Dec 2026 says a year-end email counted 7.7 million guests and 206 ports worldwide in 2026. Cruise Hive on 1 Jan 2027 reports the same totals. Both outlets list more than 5.5 million pizza slices, 29,000 Royal Railway guests, 500,000 visitors at Royal Beach Club Paradise Island, 295,000 at Thrill Waterpark, 243,000 at Hideaway Beach, and 40,600 Crown's Edge climbs. Cruise Hive says Hero of the Seas welcomes first guests in Miami on 1 Aug 2027. The email says Hero arrives in Miami next summer.
+
+Cruise Industry News on 1 Jan 2027 says 15 new cruise ships enter service this year, valued at approximately $11 billion, with more than 27,000 berths. Hero of the Seas is due for Royal Caribbean in early August. Carnival Festivale is the first newbuild for that line in nearly four years. The article also names Oceania Sonata, Amangati, and Viking Astrea. Those claims rest on that one Cruise Industry News report.
+
+CDC Vessel Sanitation Program records checked on 1 Jan 2027 show 27 Royal Caribbean ships inspected in 2026, with 10 scoring 100. Every inspected ship scored 86 or higher. Oasis of the Seas had the lowest score, 89 on 30 Jun 2026. CDC's 2026 outbreak list shows 10 gastrointestinal outbreaks and no Royal Caribbean ship.
+
+If you use a Celebrity account, watch for the New Year start day. If you hold Hero of the Seas, match your date to the line. If you booked a 2027 new ship, confirm the delivery window before you lock flights.`,
+  },
 };
