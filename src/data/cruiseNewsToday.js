@@ -838,4 +838,17 @@ CDC Vessel Sanitation Program records checked on 1 Jan 2027 show 27 Royal Caribb
 
 If you use a Celebrity account, watch for the New Year start day. If you hold Hero of the Seas, match your date to the line. If you booked a 2027 new ship, confirm the delivery window before you lock flights.`,
   },
+  '2027-01-02': {
+    description: 'Jan. 2 cruise news: Explora WhatsApp warning, Peace Boat 125th Global Voyage, Saint Lawrence 2027 homeporting.',
+    answer: 'On Jan. 2, 2027 three stories published. Explora Journeys says it does not use WhatsApp for reservation communications. Peace Boat says Pacific World left Yokohama on 15 Dec 2026 for the 125th Global Voyage. Cruise the Saint Lawrence expects a slight drop in 2027 itineraries and is focusing on homeporting in Montreal and Quebec City.',
+    summary: `Jan. 2, 2027 has three stories. Open each link for the named source and the date it was checked. This page only restates those posts.
+
+Explora Journeys posted an Important Guest Notice, checked on explorajourneys.com on 2 Jan 2027, saying it does not use WhatsApp for reservation communications. Travel Weekly and Cruise Radio reported the warning on 31 Dec 2026. Cruise Radio quoted a guest email that official reservation emails come from @explorajourneys.com or @e.explorajourneys.com. The website notice does not print those domains. Cruise Radio also quoted Explora: check an unexpected payment or personal-data request even if the message includes reservation details, and contact your bank or card issuer if you already shared payment details. Those email lines rest on Cruise Radio. This site's 31 Dec post covers Virgin Voyages and Azamara. If a WhatsApp thread asks for payment, check with Explora or your advisor first.
+
+Peace Boat says Pacific World left Yokohama on 15 Dec 2026 for the 125th Global Voyage, a 106-day trip with 1,980 passengers and 16 ports in 13 countries and regions. Cruise Industry News on 1 Jan 2027 says more than 1,980 passengers are aboard the 77,000-ton ship and that it returns to Yokohama on 31 Mar 2027. Peace Boat's itinerary, checked 2 Jan 2027, lists Yokohama on 30 Mar and Kobe on 31 Mar. Peace Boat's Japanese page and Cruise Industry News both name Nuclear Victims Forum 2027 during the Pacific leg. Peace Boat's English page uses Nuclear Survivors Forum. Relief supplies are listed for South Africa, Namibia, Argentina, Uruguay, Chile, Brazil, Peru and Samoa. If you booked this voyage, use Peace Boat's papers for the return date.
+
+Cruise Industry News on 2 Jan 2027 says Cruise the Saint Lawrence had a 2026 season broadly comparable to 2025 across nine destinations. Marjolaine de Sa expects a slight decrease in 2027 itineraries, with 2028 already showing growth. The 2027 plan focuses on a longer season and stronger homeporting in Montreal and Quebec City. Those outlook claims rest on that one outlet. Cruise the Saint Lawrence named de Sa executive director on 25 May 2026. The Montreal Port Authority on 24 Nov 2026 listed 51 Montreal cruise operations for 2027 and a 13 Feb winter start for Le Commandant Charcot. If you hold a 2027 Saint Lawrence cruise, this report does not cancel a sailing.
+
+If a reservation message asks for payment, check the line yourself. If you booked Peace Boat, match the return date to Peace Boat's itinerary. If you booked a 2027 Saint Lawrence cruise, confirm the homeport with the line.`,
+  },
 };
